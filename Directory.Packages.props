@@ -48,7 +48,7 @@
     <PackageVersion Include="Microsoft.Extensions.Options" Version="10.0.15" />
   </ItemGroup>
   <ItemGroup Label="Telemetry">
-    <PackageVersion Include="Serilog" Version="4.4.0" />
+    <PackageVersion Include="Serilog" Version="4.4.1" />
     <PackageVersion Include="Serilog.Sinks.File" Version="7.0.0" />
     <PackageVersion Include="Tomlyn" Version="2.11.1" />
     <PackageVersion Include="OpenTelemetry" Version="1.21.0" />
