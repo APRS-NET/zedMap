@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.10.0-alpha.5](https://github.com/APRS-NET/zedMap/compare/v0.10.0-alpha.4...v0.10.0-alpha.5) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** Bump csharpier from 1.4.1 to 1.4.2 ([5152e8d](https://github.com/APRS-NET/zedMap/commit/5152e8d7d0bdf1aae4c50a2ece173183def62de7))
+* **deps:** Bump Serilog from 4.4.0 to 4.4.1 ([0e8ca96](https://github.com/APRS-NET/zedMap/commit/0e8ca963c625cea92de08b4ef89fb4f901d41bd4))
+
 ## [0.10.0-alpha.4](https://github.com/APRS-NET/zedMap/compare/v0.10.0-alpha.3...v0.10.0-alpha.4) (2026-11-25)
 
 
