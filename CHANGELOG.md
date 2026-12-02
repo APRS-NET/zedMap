@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.10.0-alpha.6](https://github.com/APRS-NET/zedMap/compare/v0.10.0-alpha.5...v0.10.0-alpha.6) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** Bump the aprs-net group with 12 updates ([c2e8816](https://github.com/APRS-NET/zedMap/commit/c2e881654c9389e44820a83ef749e84d1b8b0150))
+* **deps:** Bump the avalonia group with 7 updates ([a1c3c48](https://github.com/APRS-NET/zedMap/commit/a1c3c4856135b69deb75db2eb2d2600a4488c5b1))
+* **deps:** Bump the test group with 1 update ([6593f53](https://github.com/APRS-NET/zedMap/commit/6593f53be669520975c5fcb6f9a3b48c560c4d4b))
+
 ## [0.10.0-alpha.5](https://github.com/APRS-NET/zedMap/compare/v0.10.0-alpha.4...v0.10.0-alpha.5) (2026-12-01)
 
 
