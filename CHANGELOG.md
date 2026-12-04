@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.0-alpha.7](https://github.com/APRS-NET/zedMap/compare/v0.10.0-alpha.6...v0.10.0-alpha.7) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** Bump dotnet-reportgenerator-globaltool from 5.6.1 to 5.6.2 ([abd2ab8](https://github.com/APRS-NET/zedMap/commit/abd2ab8dabd60cc37b6cf56e1d4cd3544d864aab))
+
 ## [0.10.0-alpha.6](https://github.com/APRS-NET/zedMap/compare/v0.10.0-alpha.5...v0.10.0-alpha.6) (2026-12-02)
 
 
