@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.10.0-alpha.8](https://github.com/APRS-NET/zedMap/compare/v0.10.0-alpha.7...v0.10.0-alpha.8) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** Bump dotnet-reportgenerator-globaltool from 5.6.2 to 5.6.3 ([cea403c](https://github.com/APRS-NET/zedMap/commit/cea403cc09739888145e148ec80a7b6feaf16738))
+* **deps:** Bump Serilog and Serilog.Sinks.File ([7684ab6](https://github.com/APRS-NET/zedMap/commit/7684ab6ef617d88cc533df3f0c05195e41c7ad1a))
+* **deps:** Bump the test group with 2 updates ([0e959fa](https://github.com/APRS-NET/zedMap/commit/0e959faae44f1c30b711026df211ceefa3a5d3a7))
+
 ## [0.10.0-alpha.7](https://github.com/APRS-NET/zedMap/compare/v0.10.0-alpha.6...v0.10.0-alpha.7) (2026-12-04)
 
 
