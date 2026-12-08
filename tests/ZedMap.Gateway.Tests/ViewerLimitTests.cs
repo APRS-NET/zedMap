@@ -57,13 +57,16 @@ public sealed class ViewerLimitTests(LimitedGatewayFactory factory) : IClassFixt
     public async Task ViewersOverTheLimitFromOneAddressAreRefusedAsBusyAndCountedWhenIn()
     {
         // The test server has no client address, so every viewer here comes from the same one.
+        // The class shares one gateway, and it keeps counting an earlier test's viewer until it notices the
+        // disconnect: wait until none is left, or that leftover fills the per-address limit before `second` joins.
+        var viewers = factory.Services.GetRequiredService<Server.Viewers>();
+        await WaitUntilAsync(() => Task.FromResult(viewers.Count == 0));
         await using var first = factory.CreateRemote();
         await using var second = factory.CreateRemote();
         await using var third = factory.CreateRemote();
         await first.StartAsync(Ct);
         await second.StartAsync(Ct);
         // A start returns at the handshake, before the hub counts the viewer, so wait until both are counted.
-        var viewers = factory.Services.GetRequiredService<Server.Viewers>();
         await WaitUntilAsync(() => Task.FromResult(viewers.Count == 2));
 
         var refused = await Assert.ThrowsAsync<EngineAccessException>(() => third.StartAsync(Ct));
