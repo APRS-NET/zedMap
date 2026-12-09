@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.10.0-alpha.9](https://github.com/APRS-NET/zedMap/compare/v0.10.0-alpha.8...v0.10.0-alpha.9) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** Bump the microsoft-extensions group with 7 updates ([fce53e7](https://github.com/APRS-NET/zedMap/commit/fce53e7efd01d1339125278525f47de479bc1c7c))
+* **deps:** Bump the test group with 1 update ([19893ac](https://github.com/APRS-NET/zedMap/commit/19893acf1bdefcbb85e3464fece8b742d602fabd))
+
 ## [0.10.0-alpha.8](https://github.com/APRS-NET/zedMap/compare/v0.10.0-alpha.7...v0.10.0-alpha.8) (2026-12-08)
 
 
