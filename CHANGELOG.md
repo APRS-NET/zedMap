@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.10.0-alpha.9](https://github.com/APRS-NET/zedMap/compare/v0.10.0-alpha.8...v0.10.0-alpha.9) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** Bump Microsoft.Data.Sqlite from 11.0.0 to 11.0.1 ([7f86006](https://github.com/APRS-NET/zedMap/commit/7f860065fe5ac64e1687b6e1f715cf821c46627d))
+* **deps:** Bump the aprs-net group with 12 updates ([28f3fd4](https://github.com/APRS-NET/zedMap/commit/28f3fd4407e266d3bb9f3061e9a69041766060f5))
+* **deps:** Bump the microsoft-extensions group with 7 updates ([fce53e7](https://github.com/APRS-NET/zedMap/commit/fce53e7efd01d1339125278525f47de479bc1c7c))
+* **deps:** Bump the test group with 1 update ([19893ac](https://github.com/APRS-NET/zedMap/commit/19893acf1bdefcbb85e3464fece8b742d602fabd))
+* **deps:** Bump Tomlyn from 2.11.1 to 2.11.2 ([d25bb10](https://github.com/APRS-NET/zedMap/commit/d25bb1044921706ce0660ea049459b9fa6e8c5c2))
+
 ## [0.10.0-alpha.8](https://github.com/APRS-NET/zedMap/compare/v0.10.0-alpha.7...v0.10.0-alpha.8) (2026-12-08)
 
 
