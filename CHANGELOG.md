@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.10.0-alpha.10](https://github.com/APRS-NET/zedMap/compare/v0.10.0-alpha.9...v0.10.0-alpha.10) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** Bump csharpier from 1.4.2 to 1.4.3 ([e7904a1](https://github.com/APRS-NET/zedMap/commit/e7904a186c78ed8186808bb12445e0f0a681d596))
+* **deps:** Bump Mapsui and Mapsui.Rendering.Skia ([11a09d3](https://github.com/APRS-NET/zedMap/commit/11a09d3090c6cfc5261fad48711f8294060748f3))
+* **deps:** Bump the avalonia group with 7 updates ([4380e7a](https://github.com/APRS-NET/zedMap/commit/4380e7a5761304063e3a5a932acc4aa0e398e7db))
+* **deps:** Bump the opentelemetry group with 4 updates ([06e3196](https://github.com/APRS-NET/zedMap/commit/06e3196fba6ceb8db32cc6b48085a724301bbfe2))
+
 ## [0.10.0-alpha.9](https://github.com/APRS-NET/zedMap/compare/v0.10.0-alpha.8...v0.10.0-alpha.9) (2026-12-13)
 
 
